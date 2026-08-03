@@ -1,5 +1,4 @@
 # Mushroom-Classification
-# Mushroom Classification Using Machine Learning
 
 ## Project Description
 This project uses machine learning techniques to classify mushrooms as either edible or poisonous based on their physical characteristics. The dataset was imported and cleaned in R by converting categorical variables into readable factors and preparing the data for analysis. 
